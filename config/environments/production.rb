@@ -88,8 +88,7 @@ Rails.application.configure do
   # Skip DNS rebinding protection for the default health check endpoint.
   # config.host_authorization = { exclude: ->(request) { request.path == "/up" } }
 
-
-Rails.application.configure do
+  # Allow requests from Render's default domain for this service.
   config.hosts << "odinbook-dk3c.onrender.com"
   
   OmniAuth.config.full_host = "https://odinbook-dk3c.onrender.com"
