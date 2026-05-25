@@ -36,6 +36,7 @@ class CommentsController < ApplicationController
         else
             redirect_back(fallback_location: posts_path, alert: 'Unable to delete comment.')
         end
+    end
 
         private
 
@@ -47,3 +48,4 @@ class CommentsController < ApplicationController
             @comment = Comment.find(params[:id])
         end
     end
+end
