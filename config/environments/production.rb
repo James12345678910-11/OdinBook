@@ -89,5 +89,10 @@ Rails.application.configure do
   # config.host_authorization = { exclude: ->(request) { request.path == "/up" } }
 
 
-OmniAuth.config.full_host = "https://odinbook-dk3c.onrender.com"
+Rails.application.configure do
+  config.hosts << "odinbook-dk3c.onrender.com"
+  
+  OmniAuth.config.full_host = "https://odinbook-dk3c.onrender.com"
+end
+
 end
