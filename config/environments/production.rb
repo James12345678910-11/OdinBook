@@ -92,6 +92,5 @@ Rails.application.configure do
   config.hosts << "odinbook-dk3c.onrender.com"
   
   OmniAuth.config.full_host = "https://odinbook-dk3c.onrender.com"
-end
 
 end
