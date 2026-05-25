@@ -354,6 +354,19 @@ input[type="submit"]:hover {
   background: #166fe5;
 }
 
+.post-actions {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  gap: 0.5rem;
+}
+
+.post-actions form {
+  display: inline;
+  margin: 0;
+  padding: 0;
+}
+
 /* ==========================================================================
    Error Messages
    ========================================================================== */
