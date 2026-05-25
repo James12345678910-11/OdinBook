@@ -28,7 +28,7 @@ test:
 production:
   primary:
     <<: *default
-    database: odinbook_production
+     url: <%= ENV["DATABASE_URL"] %>
   cache:
     <<: *default
     database: odinbook_production_cache
