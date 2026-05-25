@@ -43,7 +43,6 @@ class FollowsController < ApplicationController
             end
         end
 
-    end
 
     private
 
