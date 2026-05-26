@@ -4,9 +4,10 @@ default: &default
   pool: <%= ENV.fetch("RAILS_MAX_THREADS") { 5 } %>
 
 development:
-  <<: *default
+  adapter: postgresql
   database: odinbook_development
-
+  username: postgres
+  password: Ja080197mes
 test:
   <<: *default
   database: odinbook_test
