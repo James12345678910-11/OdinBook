@@ -79,4 +79,4 @@ gem "omniauth-google-oauth2"
 
 gem 'pg'
 
-gem "faker", "~> 2.20", group: :development
+gem "faker", "~> 3.8", group: :development
